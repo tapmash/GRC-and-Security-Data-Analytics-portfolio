@@ -1,53 +1,68 @@
 # GRC and Security Data Analytics Portfolio
 
-A curated portfolio showcasing hands-on work across **Governance, Risk, and Compliance (GRC)**, **threat intelligence & predictive modeling**, **security operations & network audit analytics**, **statistical anomaly detection**, and **data-driven segmentation**.
+**Tapmash** | CompTIA Security+ | Statistics postgraduate | Aspiring Junior GRC Analyst / SOC Analyst
 
-> **Credential Highlight:** CompTIA Security+ (`SY0-701`) certified, with practical implementations spanning policy authoring, framework control mapping, Python analytics, SQL databases, interactive dashboards, and anomaly detection workflows.
+I combine governance, risk and compliance (GRC) with data analysis. These five projects show how I turn security and business data into risk registers, detection logic, dashboards and clear recommendations.
 
----
-
-## Portfolio Overview
-
-| # | Project Folder | Domain Focus | Core Tools & Standards | Key Deliverable |
-|---|---|---|---|---|
-| 1 | `grc-program-fictional-company` | Enterprise GRC & Compliance | NIST CSF 2.0, NIST SP 800-53, CIS Controls, PCI DSS, POPIA | Policies, 15-item risk register, gap assessment & control mappings |
-| 2 | `grc-threat-intelligence-pipeline-PowerBI-python` | Threat Intelligence & ML | Python, Power BI | Threat intelligence workflow & Random Forest harm model (**91.77%** test accuracy) |
-| 3 | `ruifx-soc-security-analytics-mysql-powerbi` | Security Audit & SOC Analytics | Kali Linux (Nmap), Python, MySQL, Power BI | Simulated network scan ingestion, relational security DB & executive dashboards |
-| 4 | `statistical-login-anomaly-detection` | Identity & Access Analytics | Python, Streamlit, Pandas | Interactive login anomaly detection web application (`app.py`) |
-| 5 | `blue-mall-customer-segmentation-python-sql-vs_code` | Data Analytics & Segmentation | Python (`pandas`, `seaborn`), MySQL, VS Code | K-Means customer segmentation & commercial leasing insights |
+**Contact:** [LinkedIn: add your URL] | [tmashand@gmail.com](mailto:tmashand@gmail.com)
 
 ---
 
-## Featured Projects
+## Skills at a Glance
 
-### 1. GRC Program for a Fictional Organization (`grc-program-fictional-company`)
-Developed a foundational GRC program for **Bright Bean Coffee Co.** (a fictional organization), translating business and security requirements into actionable governance artifacts:
-* **Core Policies:** Access Control, Password, Acceptable Use Policy (AUP), and Incident Response.
-* **Risk & Gap Analysis:** Authored a 15-item risk register and gap assessment to prioritize remediation effort.
-* **Framework Traceability:** Mapped controls to **NIST CSF 2.0**, **NIST SP 800-53**, **CIS Controls**, **PCI DSS**, and **POPIA**.
-
-### 2. GRC Threat Intelligence Pipeline (`grc-threat-intelligence-pipeline-PowerBI-python`)
-Built a threat intelligence analytics and harm-prediction pipeline using **Python** and **Power BI**:
-* **Predictive Modeling:** Trained and evaluated a Random Forest classifier to predict harm outcomes, achieving **91.77% test accuracy**.
-* **Visual Reporting:** Produced Python charts and Power BI views to communicate risk patterns and threat indicators clearly for decision-makers.
-
-### 3. Simulated Enterprise Security Audit & SOC Analytics (`ruifx-soc-security-analytics-mysql-powerbi`)
-Designed a simulated security audit and analytics workflow for **Ruifx** (a fictional organization):
-* **Reconnaissance & Ingestion:** Processed simulated Nmap scan output (`ruifx_network_scan.txt`) into a **MySQL** database (`ruifx_sec_db`) using a Python ingestion script (`ingest.py`).
-* **Executive Visibility:** Built **Power BI** dashboards to summarize exposure findings and support security prioritization.
-
-### 4. Statistical Login Anomaly Detection (`statistical-login-anomaly-detection`)
-Created an interactive web application in **Python** using **Streamlit** and **Pandas** (`app.py`) to inspect authentication records (`logins_dataset.csv`) and flag statistical outliers in login behavior for rapid analyst triage.
-
-### 5. Customer Segmentation Analytics (`blue-mall-customer-segmentation-python-sql-vs_code`)
-Applied **K-Means clustering** in **Python** (`pandas`, `seaborn`) alongside **MySQL** and **VS Code** on customer demographic and spending data (`Customers.csv`) to group customer segments and support commercial leasing recommendations.
+| Area | Evidence |
+|---|---|
+| **GRC** | Risk register (15 risks), policy writing with traceability to POPIA, PCI DSS, CIS Controls and NIST CSF |
+| **SOC and detection** | Statistical login anomaly detection, Nmap scan analytics, threat intelligence reporting |
+| **Data and analytics** | Python (pandas, scikit-learn), SQL (MySQL), statistics, K-Means clustering |
+| **Reporting** | Power BI and Streamlit dashboards, executive-style summaries |
+| **Foundation** | CompTIA Security+ |
 
 ---
 
-## Repository Navigation
+## Projects
 
-* [GRC Program — Fictional Company](./grc-program-fictional-company)
-* [GRC Threat Intelligence Pipeline (Power BI + Python)](./grc-threat-intelligence-pipeline-PowerBI-python)
-* [Ruifx SOC & Security Analytics (MySQL + Power BI)](./ruifx-soc-security-analytics-mysql-powerbi)
-* [Statistical Login Anomaly Detection](./statistical-login-anomaly-detection)
-* [Blue Mall Customer Segmentation (Python + SQL + VS Code)](./blue-mall-customer-segmentation-python-sql-vs_code)
+| # | Project | What it shows | Tools |
+|---|---|---|---|
+| 1 | [GRC Program: Bright Bean Coffee Co.](01-grc-program-fictional-company) | Risk assessment, policy writing, control traceability | Markdown, POPIA, PCI DSS, CIS, NIST CSF |
+| 2 | [GRC Threat Intelligence Pipeline](02-grc-threat-intelligence-pipeline) | Turning incident data into executive risk reporting | Python, Power BI |
+| 3 | [RuiFX SOC Security Analytics](03-ruifx-soc-security-analytics) | Nmap scan to database to dashboard | Python, MySQL, Power BI |
+| 4 | [Statistical Login Anomaly Detection](04-statistical-login-anomaly-detection) | Detecting a brute-force burst with statistics | Python, Streamlit |
+| 5 | [Blue-Mall Customer Segmentation](05-blue-mall-customer-segmentation) | Clustering and business recommendations | Python, scikit-learn, Streamlit |
+
+### 1. GRC Program: Bright Bean Coffee Co. (fictional)
+Builds the access control side of a GRC program for a fictional South African coffee company: company profile, legal and regulatory obligations, systems inventory and tiering, a 15-item access control risk register scored on likelihood and impact, and an Access Control Policy (POL-001). A traceability matrix links every policy statement to a risk and to POPIA, PCI DSS, CIS Controls and NIST CSF references, and flags anything still to be verified.
+**Shows:** risk assessment, policy writing, framework mapping, audit-style documentation.
+
+### 2. GRC Threat Intelligence Pipeline
+Python scripts clean an incident dataset, run exploratory and regional analysis, generate charts and an executive briefing, and feed a Power BI dashboard built for CISOs and risk committees.
+**Shows:** data cleaning, EDA, translating security data into governance-level reporting.
+
+### 3. RuiFX SOC Security Analytics
+Parses Nmap scan logs with Python, loads them into a MySQL schema, and reports on threat severity distribution and port exposure in Power BI.
+**Shows:** log parsing, SQL data modelling, attack surface analysis, SOC-style dashboards.
+
+### 4. Statistical Login Anomaly Detection
+Applies daily, robust (median and MAD), hourly and rolling 60-minute z-score methods to a synthetic 30-day dataset of 4,682 login events. It found a simulated burst of 150 failed logins against one account from a single IP in about an hour, with no false positives on that scenario. The hourly method caught 138 of 150 events because the burst crossed an hour boundary, while the rolling window caught all 150. Results are limited to one simulated scenario, which the project states openly.
+**Shows:** applied statistics for detection, evaluation discipline, security investigation, dashboarding.
+**Live dashboard:** [Open the Streamlit app](https://statistical-app-anomaly-detection-avi9ncw36ntqnhnfrt8rml.streamlit.app/)
+
+### 5. Blue-Mall Customer Segmentation
+K-Means segmentation of 200 mall customers into five behavioural groups, with an interactive Streamlit dashboard and leasing and marketing recommendations. The key finding is a high-income, low-spending segment that represents the biggest untapped opportunity.
+**Shows:** machine learning, data storytelling, turning analysis into business actions.
+
+---
+
+## Tools
+
+Python, pandas, scikit-learn, Matplotlib, Plotly, Streamlit, MySQL, Power BI, Nmap output analysis, Git and GitHub, VS Code.
+
+## Certification
+- CompTIA Security+
+
+## Repository Layout
+Each project has its own numbered folder with its own README. Projects 1, 2, 4 and 5 keep their full commit history.
+
+---
+
+*All data in these projects is fictitious, synthetic or publicly available, and is used for learning purposes.*
