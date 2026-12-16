@@ -1,4 +1,4 @@
-"""Blue-Mall Customer Segmentation - Streamlit dashboard (South African Rand version).
+"""Blue-Mall Customer Segmentation.
 
 Run with:  python -m streamlit run app.py
 Expects data/Customers.csv, or upload it in the sidebar.
