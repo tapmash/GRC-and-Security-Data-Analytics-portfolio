@@ -1,0 +1,2 @@
+username,flagged_failures,first_flagged,last_flagged,distinct_ips,distinct_devices,distinct_countries,top_failure_reason,source_ips,devices,countries,successes_within_24h
+user07,150,2026-10-24 01:05:00+00:00,2026-10-24 02:04:36+00:00,1,1,1,Incorrect password,203.0.113.77,Unknown / Automated client,Unknown,6

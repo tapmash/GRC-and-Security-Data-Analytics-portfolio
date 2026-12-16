@@ -1,0 +1,83 @@
+
+--- Shape ---
+(4682, 16)
+
+--- First 5 Rows ---
+      event_id              timestamp_utc username  department    source_ip  source_country               device auth_result failure_reason    mfa_result  is_anomalous_scenario                  scenario  event_date  event_hour_utc  is_failure  is_success
+0  AUTH-000032  2026-10-01 06:01:45+00:00   user04     Finance  196.25.2.18    South Africa     Android / Chrome     FAILURE    MFA timeout       TIMEOUT                  False  Normal baseline activity  2026-10-01               6           1           0
+1  AUTH-000108  2026-10-01 06:02:52+00:00   user15  Operations  196.25.4.33        Zimbabwe    Windows 11 / Edge     SUCCESS            NaN  NOT_REQUIRED                  False  Normal baseline activity  2026-10-01               6           0           1
+2  AUTH-000027  2026-10-01 06:05:20+00:00   user04     Finance   196.25.5.9  United Kingdom    Windows 11 / Edge     SUCCESS            NaN  NOT_REQUIRED                  False  Normal baseline activity  2026-10-01               6           0           1
+3  AUTH-000002  2026-10-01 06:05:44+00:00   user01     Finance  196.25.4.33        Zimbabwe     Android / Chrome     SUCCESS            NaN  NOT_REQUIRED                  False  Normal baseline activity  2026-10-01               6           0           1
+4  AUTH-000141  2026-10-01 06:07:30+00:00   user19       Sales   196.25.5.9  United Kingdom  Windows 11 / Chrome     SUCCESS            NaN  NOT_REQUIRED                  False  Normal baseline activity  2026-10-01               6           0           1
+
+--- Last 5 Rows ---
+         event_id              timestamp_utc username  department    source_ip source_country               device auth_result failure_reason    mfa_result  is_anomalous_scenario                  scenario  event_date  event_hour_utc  is_failure  is_success
+4677  AUTH-004532  2026-10-30 16:12:08+00:00   user20       Sales  196.25.4.33       Zimbabwe    Windows 11 / Edge     SUCCESS            NaN  NOT_REQUIRED                  False  Normal baseline activity  2026-10-30              16           0           1
+4678  AUTH-004497  2026-10-30 16:55:05+00:00   user15  Operations  196.25.1.12   South Africa       macOS / Safari     SUCCESS            NaN  NOT_REQUIRED                  False  Normal baseline activity  2026-10-30              16           0           1
+4679  AUTH-004404  2026-10-30 17:08:44+00:00   user03     Finance  196.25.4.33       Zimbabwe       macOS / Safari     SUCCESS            NaN      APPROVED                  False  Normal baseline activity  2026-10-30              17           0           1
+4680  AUTH-004464  2026-10-30 17:21:06+00:00   user11          IT  196.25.4.33       Zimbabwe  Windows 11 / Chrome     SUCCESS            NaN      APPROVED                  False  Normal baseline activity  2026-10-30              17           0           1
+4681  AUTH-004449  2026-10-30 17:43:09+00:00   user09          IT  196.25.4.33       Zimbabwe       macOS / Safari     SUCCESS            NaN      APPROVED                  False  Normal baseline activity  2026-10-30              17           0           1
+
+--- Columns ---
+['event_id', 'timestamp_utc', 'username', 'department', 'source_ip', 'source_country', 'device', 'auth_result', 'failure_reason', 'mfa_result', 'is_anomalous_scenario', 'scenario', 'event_date', 'event_hour_utc', 'is_failure', 'is_success']
+
+--- Info ---
+<class 'pandas.DataFrame'>
+RangeIndex: 4682 entries, 0 to 4681
+Data columns (total 16 columns):
+ #   Column                 Non-Null Count  Dtype
+---  ------                 --------------  -----
+ 0   event_id               4682 non-null   str  
+ 1   timestamp_utc          4682 non-null   str  
+ 2   username               4682 non-null   str  
+ 3   department             4682 non-null   str  
+ 4   source_ip              4682 non-null   str  
+ 5   source_country         4682 non-null   str  
+ 6   device                 4682 non-null   str  
+ 7   auth_result            4682 non-null   str  
+ 8   failure_reason         758 non-null    str  
+ 9   mfa_result             4682 non-null   str  
+ 10  is_anomalous_scenario  4682 non-null   bool 
+ 11  scenario               4682 non-null   str  
+ 12  event_date             4682 non-null   str  
+ 13  event_hour_utc         4682 non-null   int64
+ 14  is_failure             4682 non-null   int64
+ 15  is_success             4682 non-null   int64
+dtypes: bool(1), int64(3), str(12)
+memory usage: 1.2 MB
+
+--- Describe ---
+           event_id              timestamp_utc username  department   source_ip source_country               device auth_result      failure_reason mfa_result is_anomalous_scenario                  scenario  event_date  event_hour_utc   is_failure   is_success
+count          4682                       4682     4682        4682        4682           4682                 4682        4682                 758       4682                  4682                      4682        4682     4682.000000  4682.000000  4682.000000
+unique         4682                       4675       20           5           7              4                    5           2                   3          5                     2                         2          30             NaN          NaN          NaN
+top     AUTH-000032  2026-10-01 11:29:10+00:00   user07  Operations  196.25.3.7   South Africa  Windows 11 / Chrome     SUCCESS  Incorrect password   APPROVED                 False  Normal baseline activity  2026-10-24             NaN          NaN          NaN
+freq              1                          2      359        1140         775           3056                 1161        3924                 341       2598                  4532                      4532         291             NaN          NaN          NaN
+mean            NaN                        NaN      NaN         NaN         NaN            NaN                  NaN         NaN                 NaN        NaN                   NaN                       NaN         NaN        9.772320     0.161897     0.838103
+std             NaN                        NaN      NaN         NaN         NaN            NaN                  NaN         NaN                 NaN        NaN                   NaN                       NaN         NaN        3.034069     0.368395     0.368395
+min             NaN                        NaN      NaN         NaN         NaN            NaN                  NaN         NaN                 NaN        NaN                   NaN                       NaN         NaN        1.000000     0.000000     0.000000
+25%             NaN                        NaN      NaN         NaN         NaN            NaN                  NaN         NaN                 NaN        NaN                   NaN                       NaN         NaN        8.000000     0.000000     1.000000
+50%             NaN                        NaN      NaN         NaN         NaN            NaN                  NaN         NaN                 NaN        NaN                   NaN                       NaN         NaN       10.000000     0.000000     1.000000
+75%             NaN                        NaN      NaN         NaN         NaN            NaN                  NaN         NaN                 NaN        NaN                   NaN                       NaN         NaN       12.000000     0.000000     1.000000
+max             NaN                        NaN      NaN         NaN         NaN            NaN                  NaN         NaN                 NaN        NaN                   NaN                       NaN         NaN       19.000000     1.000000     1.000000
+
+--- Missing Values Per Column ---
+event_id                    0
+timestamp_utc               0
+username                    0
+department                  0
+source_ip                   0
+source_country              0
+device                      0
+auth_result                 0
+failure_reason           3924
+mfa_result                  0
+is_anomalous_scenario       0
+scenario                    0
+event_date                  0
+event_hour_utc              0
+is_failure                  0
+is_success                  0
+dtype: int64
+
+--- Total Duplicate Rows ---
+0
