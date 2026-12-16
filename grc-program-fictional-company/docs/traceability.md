@@ -1,0 +1,35 @@
+# Policy Traceability Matrix (POL-001)
+Status: DRAFT. Rows 4.1.1 to 4.3.7 approved. Rows 4.4.1 onward still to be done.
+Risk IDs refer to risk-register.md v1.0 (R01 to R15).
+
+| Statement # | Short summary of statement | Risk ID(s) | Obligation(s) | Repo file confirming any fact claimed |
+|---|---|---|---|---|
+| **4.1.1** | All access requests and changes must use the IT Service Desk; verbal, email, or IM requests are barred. | R13 | POPIA s19, CIS 6.1, NIST PR.AA-01 | `company-profile.md` (IT Helpdesk), `systems-inventory.md` (IT Service Desk) |
+| **4.1.2** | Access tickets must be raised by a Line Manager, Branch Manager, or HR; self-raising is prohibited. | R13 | POPIA s19, CIS 6.1, NIST PR.AA-01 | `company-profile.md` (Branch Manager, HR) |
+| **4.1.3** | Access follows the role-to-access matrix and operational necessity; copying permissions from peers is barred. | R11 | PCI 7.2.2, CIS 6.1, CIS 6.8, NIST PR.AA-05 | to verify (role-to-access matrix not in repo) |
+| **4.1.4** | Line/Branch Manager approves baseline access; higher tiers require System Owner approval per Standard. | R13, R11 | POPIA s19, PCI 7.2.2, CIS 6.1, CIS 6.8, NIST PR.AA-05 | `systems-inventory.md` (System Owner column) for who owns each system; `systems-tiering.md` (Section 6) for which tier each system is in; `to verify` for the rule that higher tiers need System Owner approval (neither file states it) |
+| **4.1.5** | Personnel cannot approve their own requests or exceptions; COO approves for the IT Manager. | R13 | NIST PR.AA-05 | `company-profile.md` (COO, IT Manager) |
+| **4.1.6** | IT Helpdesk retains complete access request, approval, and fulfilment records per Standard retention period. | R13 | POPIA s19, CIS 6.1 | `company-profile.md` (IT Helpdesk); `to verify` (Access Control Standard) |
+| **4.2.1** | New Line/Branch Manager submits a role-change Service Desk ticket on or before the effective transfer date. | R08, R13 | CIS 6.1, NIST PR.AA-01 | `company-profile.md` (Branch Manager), `systems-inventory.md` (IT Service Desk) |
+| **4.2.2** | Prior-role access must be removed when a role change takes effect; retaining old access for convenience is barred. | R08 | POPIA Condition 7, PCI 7.2.2, CIS 6.2, NIST PR.AA-05 | to verify |
+| **4.2.3** | New-role entitlements are provisioned via the role-to-access matrix and Section 4.1.4 tier approvals. | R08, R11 | PCI 7.2.2, CIS 6.1, CIS 6.8, NIST PR.AA-05 | to verify (role-to-access matrix not in repo) |
+| **4.2.4** | Temporary handover access to former systems requires a Section 5 exception with former System Owner agreement. | R08 | PCI 7.2.2, NIST PR.AA-05 | to verify (Access Control Standard) |
+| **4.3.1** | HR submits exit tickets on/before last working day, or alerts IT before notifying staff of a dismissal. | R01, R09 | POPIA Condition 7, PCI 8.2.5, CIS 6.2, NIST PR.AA-01 | `company-profile.md` (HR, IT Manager, IT Helpdesk) |
+| **4.3.2** | All logical access (including CartSmartz Seller Portal) revoked within Standard timeframe; instant on dismissal. | R01, R09 | POPIA Condition 7, PCI 8.2.5, CIS 6.2, NIST PR.AA-01 | `systems-inventory.md` (CartSmartz); `to verify` (Access Control Standard) |
+| **4.3.3** | Leaver accounts must be disabled rather than deleted within the Section 4.3.2 timeframe. | R01, R09 | PCI 8.2.5, CIS 6.2, NIST PR.AA-01 | to verify |
+| **4.3.4** | IT compiles leaver system list from inventory and directory; ticket stays open until all platforms are verified disabled. | R01, R09 | POPIA Condition 7, PCI 8.2.5, CIS 6.2, NIST PR.AA-01 | `company-profile.md` (IT Helpdesk), `systems-inventory.md` (E-Commerce Integration Specialist; `company-profile.md` says "E-Com Specialist") |
+| **4.3.5** | Physical keys, cards, fobs, and equipment returned on last working day and signed off by HR and Facilities. | R14 | POPIA Condition 7, PCI Req 9 (sub-requirement to verify, see V4), NIST PR.AA-06 | `company-profile.md` (HR, Facilities) |
+| **4.3.6** | Branch IT Technician disables departing individual's POS login card and PIN within the Section 4.3.2 timeframe. | R09 | PCI 8.2.5 (V2, POS PIN scope to verify), CIS 6.2, NIST PR.AA-01 | `company-profile.md` ("Branch Tech"), `systems-inventory.md` ("IT Support Technician - Branch Hardware & Networks"), wording differs from policy |
+| **4.3.7** | Leaver revocation and asset return rules apply equally to temp workers, consultants, and contractors. | R01 (note: contractor leavers are not named in R01's text) | POPIA Condition 7, PCI 8.2.5, CIS 6.2, NIST PR.AA-01 | to verify |
+| **4.4.1** | Systems protected by risk-appropriate authentication defined and maintained by IT Manager in the Standard. | R03, R07 | POPIA s19, NIST PR.AA-03 | `company-profile.md` (IT Manager); `to verify` (Access Control Standard) |
+| **4.4.2** | Multi-factor authentication required for privileged accounts, remote access, and higher-risk systems per Standard. | R03, R07 | POPIA s19, PCI 8.4.2 (V1), PCI 8.4.3 (to verify), CIS 6.4, CIS 6.5, NIST PR.AA-03 | `to verify` (Access Control Standard; `systems-tiering.md` does not state MFA) |
+| **4.4.3** | Point-of-sale terminal access must use authentication unique to each individual per Standard. | no risk covers it directly; R09 is a partial link (anyone who knows the PIN) | PCI 8.2.1, PCI 8.2.2, PCI 8.2.5 (V2, POS PIN scope to verify), NIST PR.AA-01 | `to verify` (Access Control Standard) |
+| **4.4.4** | Every account and credential (except service accounts) must belong to one identifiable person; sharing is barred. | R06 | PCI 8.2.1, PCI 8.2.2, NIST PR.AA-01 | `to verify` |
+| **4.4.5** | Vendor-supplied default credentials must be changed before putting any system or device into use. | R04 | PCI 2.2.2, CIS 4.7 | `to verify` |
+| **4.4.6** | Authentication exceptions follow Section 5; exceptions are prohibited for privileged accounts. | R03 | PCI 8.4.2 (V1), CIS 6.5, NIST PR.AA-03 | `to verify` |
+| **4.4.7** | Service accounts must have a named owner and cannot be used for interactive logon without a Section 5 exception. | gap, per risk-register Coverage Gaps Note | PCI 8.6.1 | `risk-register.md` (Coverage Gaps Note) |
+| **4.5.1** | Privileged/administrative access requests require IT Manager approval (or COO approval for the IT Manager). | R02, R12 | PCI 7.2.2, CIS 5.4, NIST PR.AA-05 | `company-profile.md` (IT Manager, COO) |
+| **4.5.2** | Privileged access grants expire after the Standard's maximum period and require re-approval before expiry. | R02, R12 | PCI 7.2.4, CIS 5.4, NIST PR.AA-05 | `to verify` (Access Control Standard) |
+| **4.5.3** | Administrators must use dedicated separate admin accounts for privileged tasks, never daily user accounts. | R03, R12 | CIS 5.4, NIST PR.AA-05 | `to verify` |
+| **4.5.4** | System Owner and the person administering the system must be separate individuals to prevent conflict of interest. | R12 (partial; PR.AA-05 separation of duties) | PCI 7.2.2, NIST PR.AA-05 | `systems-inventory.md` (System Owner column); `to verify` (separation rule) |
+|
