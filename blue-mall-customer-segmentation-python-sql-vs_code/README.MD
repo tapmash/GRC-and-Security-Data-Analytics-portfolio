@@ -8,7 +8,7 @@ A complete machine learning project that segments Blue-Mall customers into disti
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://YOUR-APP-NAME.streamlit.app)
 
-**Try it live:** [https://YOUR-APP-NAME.streamlit.app](https://YOUR-APP-NAME.streamlit.app)
+**Try it live:** [https://my9kzzl7ahrm3z5rr3btva.streamlit.app/](https://YOUR-APP-NAME.streamlit.app)
 
 > The raw dataset is not hosted here. Download `Customers.csv` from Kaggle (see Data Source) and upload it using the sidebar of the app.
 
