@@ -1,0 +1,7 @@
+username,timestamp_utc,source_ip,source_country,device,mfa_result,ip_seen_in_flagged_failures
+user07,2026-10-24 06:10:45+00:00,196.25.2.18,South Africa,Android / Chrome,APPROVED,False
+user07,2026-10-24 07:36:31+00:00,196.25.3.7,South Africa,Android / Chrome,NOT_REQUIRED,False
+user07,2026-10-24 08:27:39+00:00,196.25.1.24,South Africa,Android / Chrome,NOT_REQUIRED,False
+user07,2026-10-24 12:40:13+00:00,196.25.1.24,South Africa,macOS / Safari,APPROVED,False
+user07,2026-10-24 12:49:53+00:00,196.25.5.9,United Kingdom,Android / Chrome,APPROVED,False
+user07,2026-10-24 13:59:38+00:00,196.25.5.9,United Kingdom,Android / Chrome,APPROVED,False

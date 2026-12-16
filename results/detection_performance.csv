@@ -1,0 +1,6 @@
+method,TP,FP,FN,TN,precision_%,recall_%,FPR_%
+Daily standard,150,0,0,608,100.0,100.0,0.0
+Daily robust,150,0,0,608,100.0,100.0,0.0
+Hourly,138,0,12,608,100.0,92.0,0.0
+Rolling 60-min,150,0,0,608,100.0,100.0,0.0
+Combined (any),150,0,0,608,100.0,100.0,0.0

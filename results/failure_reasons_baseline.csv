@@ -1,0 +1,4 @@
+failure_reason,failed_logins,percentage
+Incorrect password,191,31.41
+Unknown device,209,34.38
+MFA timeout,208,34.21
