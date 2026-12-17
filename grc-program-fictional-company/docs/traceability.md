@@ -32,4 +32,7 @@ Risk IDs refer to risk-register.md v1.0 (R01 to R15).
 | **4.5.2** | Privileged access grants expire after the Standard's maximum period and require re-approval before expiry. | R02, R12 | PCI 7.2.4, CIS 5.4, NIST PR.AA-05 | `to verify` (Access Control Standard) |
 | **4.5.3** | Administrators must use dedicated separate admin accounts for privileged tasks, never daily user accounts. | R03, R12 | CIS 5.4, NIST PR.AA-05 | `to verify` |
 | **4.5.4** | System Owner and the person administering the system must be separate individuals to prevent conflict of interest. | R12 (partial; PR.AA-05 separation of duties) | PCI 7.2.2, NIST PR.AA-05 | `systems-inventory.md` (System Owner column); `to verify` (separation rule) |
+| **4.5.5** | All privileged/admin accounts (including Muza IT) must be uniquely named; generic/shared admin logins barred. | R02, R10 | PCI 8.2.1, PCI 8.2.2, CIS 5.4, NIST PR.AA-01 | `company-profile.md` (Muza IT); `to verify` (named accounts) |
+| **4.5.6** | All privileged accounts and entitlements must be included in scheduled access reviews (and Global Admin under 4.6.2). | R02, R12 | POPIA s19, PCI 7.2.4, CIS 5.1, NIST PR.AA-05 | `to verify` |
+| **4.5.7** | IT Manager must assign a named backup administrator for every Tier 1 system to prevent single-person dependency. | R12 | PCI 7.2.2, CIS 5.4, NIST PR.AA-05 | `company-profile.md` (IT Manager), `systems-tiering.md` (Section 6 for Tier 1 list), `systems-inventory.md` (administrators); `to verify` (backup admin assignment) |
 |
