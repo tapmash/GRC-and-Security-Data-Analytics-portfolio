@@ -1,6 +1,6 @@
 # **Blue-Mall Customer Segmentation with K-means clustering**
 
-**Data note**: All data used in this project is fictitious. The content is strictly for learning purposes only!
+**Data note**: _All data used in this project is fictitious. The content is strictly for learning purposes only!_
 
 A complete machine learning project that segments Blue-Mall customers into distinct behavioural groups using K-Means clustering based on their annual income and spending scores to facilitate the generation of actionable recommendations.
 
@@ -14,7 +14,7 @@ A complete machine learning project that segments Blue-Mall customers into disti
 ## 🖼️ Results at a Glance
 
 ### Customer Segments
-Five distinct behavioural segments based on Annual Income vs. Spending Score. Black crosses mark the cluster centroids.
+Distinct behavioural segments based on Annual Income vs. Spending Score. Black crosses mark the cluster centroids.
 
 <p align="center">
   <img src="images/customer_segments.png" alt="Customer Segments" width="900">
