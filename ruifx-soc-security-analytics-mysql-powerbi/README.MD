@@ -1,5 +1,5 @@
 @'
-# Ruifx SOC Security Analytics Pipeline
+# Ruifx SOC Security Analytics Pipeline (Fictitious company)
 
 An end-to-end security analytics and threat intelligence pipeline designed to ingest Nmap network scan logs into a local MySQL database, normalize vulnerability metrics, and power an executive Power BI dashboard.
 
