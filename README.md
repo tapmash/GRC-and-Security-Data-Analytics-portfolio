@@ -1,8 +1,11 @@
 # GRC and Security Data Analytics Portfolio
 
 **Tapera Mashandudze** 
+
 CompTIA Security+ Certified | Statistics postgraduate | Aspiring Junior GRC Analyst / SOC Analyst
+
 [tmashand@gmail.com](mailto:tmashand@gmail.com) | https://github.com/tapmash | https://www.linkedin.com/in/tapmash
+
 **Cape Town, South Africa**
 
 I combine governance, risk and compliance (GRC) with data analysis. These five projects show how I turn security and business data into risk registers, detection logic, dashboards and clear recommendations.
